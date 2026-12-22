@@ -85,7 +85,7 @@ Then open <http://localhost:8000>. A local web server is needed because browsers
 ## Deployment
 
 GitHub Pages serves the `main` branch from the repository root. `CNAME` points it at
-`retailchronicle.perfectionists.me`; the DNS record is a CNAME to `adhityasreenivas.github.io`. Any push to
+`retailchronicle.perfectionists.me`, and that domain's DNS points at GitHub Pages. Any push to
 `main` republishes the site within a minute or two. Keep `CNAME`, `.nojekyll`, `index.html`, `assets/` and
 `data/` at the root, or the live site breaks.
 
